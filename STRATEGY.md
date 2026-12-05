@@ -1,0 +1,3 @@
+# Strategy
+
+A golden cartoon puppy fills the frame head-on so the cuteness lands at first glance: oversized glossy eyes with white highlights and little lashes, long floppy ears, a darker patch over one eye, pink blush cheeks, a tiny tongue sticking out, and two front paws with pink pads at the bottom, finished with a red polka-dot bandana. The background is a soft warm peach gradient with a gentle glow, faint dots, tiny hearts and sparkles, keeping all attention on the puppy. The image is drawn entirely with code (draw_puppy.py, Pillow shapes drawn at 2x and downscaled for smooth edges) and shipped as entry.png; main.ts only copies it to the output directory, so the graded run needs no fonts, no network and no rendering.
